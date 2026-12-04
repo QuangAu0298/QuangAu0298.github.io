@@ -13,31 +13,23 @@ labels:
 ---
 
 ![MC Escher, Structured but Incoherent Designs](../img/essay_imgs/mc_escher_painting1.jpg)
-
 ## Drawing and Coding
 Though there exists a clear distinction between the fields of STEM and the fine arts, in the back pocket of every student and scholar’s toolkit is the creativity to design solutions to new challenges. However, it is not always the case that a new problem requires a novel solution; finding a solution to a known and similar problem is often the most efficient and effective approach. In the fine arts, a design problem may entail taking something that already exists and simply transforming its form or function, or repurposing it in its entirety for a completely different application. For example, there is a nearly infinite number of ways one can design a coffee table, yet the ones most often found in homes generally follow the same approach. Whether it is easier and cheaper to produce, or simply the style that most people seek out, regardless of the reasons for their ubiquity, there will always be some designs and approaches that become so commonplace they set the standard.
-
 
 ![Principles of Design Information](../img/essay_imgs/principles-of-design-poster.png)
 
 In software engineering, and engineering in general, you will find that among the multitudes of programs, dynamic libraries, and web services, each product is often tackling the same challenges, such as communicating with and modifying online databases, displaying and updating components in response to user input, or mutating data from one form to another in order to work with functions expecting specific types of inputs. For each of these problems, there is also a multitude of different ways designers and engineers can solve them. Yet, as seen in the case of the coffee table, there exists a commonly accepted structure and approach employed by all of them: a pattern of design.
 
-## What is Design and the principles of art
-
 ![Principles of Design Diagram](../img/essay_imgs/principles_of_art_diagram.png)
-
-In terms of art and visual media, design describes the arrangement or composition of visual elements, often guided by the (principles of art/design)[https://www.thoughtco.com/principles-of-art-and-design-2578740]. Decisions regarding why an element is a certain size, color, or shape, and why it is placed near the center, along the edges, or close to other elements, are all choices an artist makes to achieve a specific effect. As a practical example, advertisements for movies, products, and businesses utilize the principles of art to draw the attention of passersby. In particular, the principles of "emphasis" and "contrast" can be manipulated to guide a viewer’s focus across a slogan, image, or face, which helps subtly influence their next purchase. In practice, how an advertisement or artwork implements the principles of design can vary greatly, but the basic strategies used, such as changing the size, color, contrast, and position of elements remain the same.  
-
-## The Artistic nature of problem solving in Coding
+## What is Design and the principles of art
+In terms of art and visual media, design describes the arrangement or composition of visual elements, often guided by the [principles of art/design](https://www.thoughtco.com/principles-of-art-and-design-2578740). Decisions regarding why an element is a certain size, color, or shape, and why it is placed near the center, along the edges, or close to other elements, are all choices an artist makes to achieve a specific effect. As a practical example, advertisements for movies, products, and businesses utilize the principles of art to draw the attention of passersby. In particular, the principles of "emphasis" and "contrast" can be manipulated to guide a viewer’s focus across a slogan, image, or face, which helps subtly influence their next purchase. In practice, how an advertisement or artwork implements the principles of design can vary greatly, but the basic strategies used, such as changing the size, color, contrast, and position of elements remain the same.  
 
 ![SOLID Principles of OOP](../img/essay_imgs/solid_principles_infoimg.webp)
-
-In software engineering and programming, there also exists a set of distinct principles that developers use to guide their work, such as the (SOLID principles)[https://medium.com/@peterlee2068/software-design-principles-every-programmer-should-know-c164a83c6f87] which are derived from the object-oriented style of programming. These principles do not define explicit patterns by themselves, yet they further highlight the similarities between creating art and writing software. 
-
-## What are Patterns in Art and Coding
+## The Artistic nature of problem solving in Coding
+In software engineering and programming, there also exists a set of distinct principles that developers use to guide their work, such as the [SOLID principles](https://medium.com/@peterlee2068/software-design-principles-every-programmer-should-know-c164a83c6f87) which are derived from the object-oriented style of programming. These principles do not define explicit patterns by themselves, yet they further highlight the similarities between creating art and writing software. 
 
 ![Painting on Canvas](../img/essay_imgs/stock_painting_img.jpg)
-
+## What are Patterns in Art and Coding
 “Patterns” in both art and coding are simply distinct units of elements or components repeated throughout a single work or a collection of pieces. In programming, a pattern can be defined simply as a function called multiple times within a class or another function. In its simplest and most literal sense, a coding pattern can just be reused code such as a function, class, or dynamic library shared across multiple programs. By that logic, practically everything in code falls under the notion of a pattern. To refocus on the process of building a program rather than just the finished product, the patterns to be discussed in the next paragraphs will apply specifically to the design and planning phases of software development. A design pattern describes how engineers implement recurring, generic features found across most software, such as client-database communication, updating UI elements in response to user input or server output, and organizing how components interact. 
 
 ## Reduce, Reuse, and Recycle
@@ -45,10 +37,8 @@ For many functions and features that modern programs need to work as viable prod
 MVC is not the only viable structure a codebase can use to achieve these capabilities, yet it appears in many successful, well-maintained projects and is widely regarded as a standard by many developers.
 
 
-## Are Design Patterns Needed?
-
 ![Painting with No Intentional Design](../img/essay_imgs/splatter_paint_img.jpg)
-
+## Are Design Patterns Needed?
 Returning to the field of visual art and its design principles, it is important to recognize that people did not create the principles before they created good art, it was the other way around. Most people could generally discern "good," "appealing," or "effective" art from the rest. Within that body of exemplary work, common patterns and strategies employed by those artists were identified, and over time that knowledge was condensed and categorized into the principles we know today. For each individual artist who found success, a certain degree of inspiration and "emulation" of the successful artists who came before them was required. Eventually, the most common design choices persisted until they became a kind of doctrine.
 Many of the software design patterns found online were likely developed in the same way: programmers observed which choices succeeded and which failed, carried those lessons into new projects, and passed them on to the next generation of developers, who refined them until they became recognized standards.
 These design patterns are derived from the vast collective experience of programmers who have built projects that both succeeded and failed, condensed into lessons for aspiring developers to learn from. It would be folly to ignore that kind of wisdom.
@@ -61,19 +51,19 @@ For my own usage of design patterns in my final project for the 314 ICS course a
 * Singleton: All database interactions must go through the Prisma client reference. 
 * Reactive Data: Using the React useState hook, data updated by user input triggers a re-render. 
 
-### The Ease of Coding with a Design in Mind
-
 ![Binary Structured like a city skyline](../img/essay_imgs/binarycity_art.jpeg)
-
+### The Ease of Coding with a Design in Mind
 Each design pattern reinforces the principles of object-oriented programming by keeping components modular, with clear responsibilities for each piece. Having mostly experienced software development as a solo engineer, being able to hand off parts of the codebase while improving other sections has been hugely beneficial for both speed and code quality. Without a clear structure, a single class or object often ends up handling multiple tasks, forcing every debugging effort back into that one file. With these design patterns in place, debugging is much easier, and navigating the codebase to find specific components beats digging through every function in a single "Swiss Army knife" file. This experience on the ICS 314 final project has given me a deeper appreciation for establishing a solid architecture, whether working on a team or alone, to make development smoother. 
 
 
 ## What future projects will look like due to Design patterns
-
 As technology advances and new development processes emerge, I do not expect software engineering design patterns to change drastically from what they are today. The limitations and hurdles inherent in software development that make design patterns valuable will likely remain the same, because they shape how developers interact with and organize a codebase, not the specific tools, programming languages, or even algorithms. In the same vein, the principles of art have not changed as people moved from traditional oil painting and marble sculpting to digital art and 3D modeling, because they govern how an artist arranges and interacts with a medium rather than the medium itself.
 No matter the era, even when AI generates 95% of all code or images on the web, developers and creators alike will always need the creativity to recognize and apply these patterns and principles to make their work the best it can be.
 
 ![Painting Ghibli Animation](../img/essay_imgs/ghibli_painting_art.gif)
 
-## AI Usage
-Gemini was used to fix any capitalization errors, misspellings, and improper grammar. All content was authored by Au Quang.
+
+---
+### AI Usage
+
+Gemini was used to find and fix any capitalization errors, misspellings, and improper grammar. All content was authored by Au Quang.
