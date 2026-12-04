@@ -8,7 +8,7 @@ published: true
 labels:
   - Programming Practices
   - Visual Art and Design
-  -	Development Process
+  - Development Process
   - Code Architecture
 ---
 
