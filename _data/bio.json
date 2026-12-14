@@ -10,7 +10,7 @@
     "location": { "address": "", "postalCode": "96817", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
       { "network": "github", "username": "QuangAu0298", "url": "https://github.com/QuangAu0298" },
-      { "network": "linkedin", "username": "auquang", "url": "http://linkedin.com/in/au-quang-924a32433/" },
+      { "network": "linkedin", "username": "auquang", "url": "http://linkedin.com/in/au-quang-924a32433/" }
     ]
   },
   "interests": [
@@ -18,16 +18,16 @@
     { "name": "Art and Animations" },
     { "name": "3D Graphics" },
     { "name": "Video Games" },
-    { "name": "Cyber Security" },
+    { "name": "Cyber Security" }
   ],
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "Javascript", "Typescript" ]
+      "keywords": [ "C", "C++", "Java", "Javascript", "Typescript", "HTML", "React", "NextJs", "BootStrap" ]
     },
     {
       "name": "Toolsets/OS",
-      "keywords": [ "Windows", "Git/GitHub", "g++", "Visual Studio Code" ]
+      "keywords": [ "Windows", "Git/GitHub", "g++", "Visual Studio Code", "Vercel", "Postgres", "Prisma" ]
     }
   ],
   "education": [
@@ -53,7 +53,7 @@
         "Foot Patrols, and perimeter inspections of Airport premises and restricted areas",
         "Conducted baggage inspections, incident reports, and managed team members"
       ]
-    },
+    }
   ],
   "volunteer": [
     
