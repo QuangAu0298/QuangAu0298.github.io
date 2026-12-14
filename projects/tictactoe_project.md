@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/tic_tac_tow_stock.png
+image: img/tic_tac_toe_stock.png
 title: "Dynamic Tic Tac Toe on a Webpage"
 date: 2026-11
 published: true
