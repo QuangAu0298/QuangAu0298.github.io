@@ -2,7 +2,6 @@
 layout: essay
 type: essay
 title: "LittNebula Effort Analysis"
-# All dates must be YYYY-MM-DD format!
 date: 2026-12-13
 published: true
 labels:
