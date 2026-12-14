@@ -9,6 +9,7 @@ labels:
   - Software Development
   - Game
   - ICS 314
+summary: "A simple implementation of the tic-tac-toe game, with a changable board size and a somewhat smart bot opponent to play against or play for you"
 ---
 
 ![Tic-Tac-Toe Game](../img/tictactoe_game.jpg)

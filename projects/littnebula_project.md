@@ -11,6 +11,7 @@ labels:
   - Word Cloud
   - Literature
   - ICS 314 Final Project
+summary: "A platform for students and reasearchers to analyze large bodies of literature of any genre, author, or language, and to share those findings with others"
 ---
 
 ![Word Cloud Stock Example](../img/essay_imgs/wordcloud_stockgraphic.jpg)
